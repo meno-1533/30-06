@@ -1,0 +1,13 @@
+{
+	"folders": [
+		{
+			"path": "."
+		},
+		{
+			"path": "../../Downloads/material-aluno"
+		}
+	],
+	"settings": {
+		"liveServer.settings.multiRootWorkspaceName": "30-06"
+	}
+}
